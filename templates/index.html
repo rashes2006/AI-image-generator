@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Image Generator</title>
+    <style>
+
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        background-image: url("https://media.istockphoto.com/id/185215907/photo/big-planets-and-shining-stars-galaxy-in-space.jpg?s=612x612&w=0&k=20&c=TUgNudYwhKD6IEuR0ZR8QLTCeMSRIazDOS6kN54upb4=");
+        background-repeat: no-repeat;
+        background-size: 100%;
+    }
+
+    h1 {
+        font-size: 2.5em;
+        text-shadow: 0 0 10px #445555, 0 0 20px #00ffe7;
+        margin-bottom: 40px;
+        font-style: italic;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background: rgba(0, 0, 0, 0.6);
+        padding: 30px 40px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0, 255, 231, 0.3);
+        border: 1px solid #00ffe7;
+    }
+
+    input[type="text"] {
+        padding: 12px 20px;
+        border-radius: 8px;
+        border: none;
+        outline: none;
+        width: 300px;
+        font-size: 1em;
+        background: #1f1f1f;
+        color: #00ffe7;
+        box-shadow: inset 0 0 10px #00ffe7;
+        margin-bottom: 20px;
+        transition: 0.3s ease;
+    }
+
+    input[type="text"]::placeholder {
+        color: #00ffe7a1;
+    }
+
+    input[type="text"]:focus {
+        box-shadow: 0 0 10px #00ffe7, 0 0 20px #00ffe7;
+    }
+
+    button {
+        padding: 12px 25px;
+        font-size: 1em;
+        color: #000;
+        background: #00ffe7;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s ease;
+        font-weight: bold;
+    }
+
+    button:hover {
+        background: #00c9b7;
+        box-shadow: 0 0 15px #00ffe7, 0 0 25px #00ffe7;
+        color: #fff;
+    }
+
+    .sidebar {
+        height: 100%;
+        width: 200px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(10px);
+        overflow-x: hidden;
+        padding-top: 60px;
+}
+
+.sidebar a {
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 18px;
+  color: #f1f1f1;
+  display: block;
+  cursor: pointer;
+  transition: 0.3s ease;
+  background-color: rgba(0, 0, 0, 0.2);
+
+}
+
+.sidebar a:hover {
+  background-color: #575757;
+  box-shadow: 0 0 15px #00ffe7, 0 0 25px #00ffe7;
+}
+
+.image-box {
+            margin-top: 20px;
+            border: 2px solid #ccc;
+            padding: 10px;
+            display: inline-block;
+        }
+        .image-box img {
+            max-width: 100%;
+            height: auto;
+        }
+    ul{
+        margin: 0;
+        padding: 0;
+    }
+    ul li{
+        list-style: none;
+        display: block;
+        font-family: montserrat;
+        text-decoration: none;
+        text-transform: uppercase;
+        font-size: 20px;
+        color: #fff;
+        position: relative;
+        padding: 25px 0 25px 25px;
+    }
+    ul li a::before{
+        content: '';
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 0;
+        height: 100%;
+        background: #e3epf7;
+        border-radius: 40px 0 0 40px;
+        z-index: -1;
+        transition: all 300ms ease-in-out;
+    }
+    .sidebar ul li a:hover {
+        color: #2b2626;
+    }
+    .sidebar ul li a:hover::before {
+        width: 95%;
+    }
+    .sidebar ul li a::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 0;
+        height: 100%;
+        background: #e3e3f7;
+        border-radius: 40px 0 0 40px;
+        z-index: -1;
+        transition: all 300ms ease-in-out;
+    }
+    
+    </style>
+</head>
+<body>
+    <h1>AI Image Generator</h1>
+    <form method="POST">
+        <input type="text" name="prompt" placeholder="Enter your prompt..." required>
+        <button type="submit">Generate</button>
+    </form>
+    <div class="sidebar">
+        <ul>
+            <li><a href="!">Home</a></li>
+            <li><a href="!">About</a></li>
+            <li><a href="!">Services</a></li>
+            <li><a href="!">Contact</a></li>
+        </ul>
+    </div>
+    <!-- <div class="top-bar">
+        <a href="#">AI Videos</a>
+        <a href="#">AI Text Editior</a>
+        <a href="#">AI VoiceMaker</a>
+  </div> -->
+   
+</body>
+</html>
+
